@@ -1,7 +1,7 @@
 from sklearn.metrics import precision_score, recall_score, f1_score
 
 y_true = [1,1,0,0,1,0,1,0,1,1] #Valores reales
-y_pred = [0,0,0,0,1,1,1,0,1,1] #Prediccion
+y_pred = [0,0,0,0,1,1,1,0,1,0] #Prediccion
 
 print(f"Precision:{precision_score(y_true, y_pred):.2f}") #Estamos calculando las metricas de nuestro modelo
 print(f"Recall:{recall_score(y_true, y_pred):.2f}")
